@@ -15,19 +15,20 @@ import {
   Building2,
   User,
   X,
-  Plus
+  Plus,
+  IndianRupee
 } from 'lucide-react';
 import { StatCard, Card } from '../components/UI';
 import { formatCurrency, cn } from '../lib/utils';
 import { motion, AnimatePresence } from 'motion/react';
 
 const budgetData = [
-  { name: 'Jan', budget: 400000, actual: 380000 },
-  { name: 'Feb', budget: 450000, actual: 420000 },
-  { name: 'Mar', budget: 500000, actual: 550000 },
-  { name: 'Apr', budget: 480000, actual: 460000 },
-  { name: 'May', budget: 520000, actual: 510000 },
-  { name: 'Jun', budget: 600000, actual: 580000 },
+  { name: 'Jan', budget: 4000000, actual: 3800000 },
+  { name: 'Feb', budget: 4500000, actual: 4200000 },
+  { name: 'Mar', budget: 5000000, actual: 5500000 },
+  { name: 'Apr', budget: 4800000, actual: 4600000 },
+  { name: 'May', budget: 5200000, actual: 5100000 },
+  { name: 'Jun', budget: 6000000, actual: 5800000 },
 ];
 
 const inventoryData = [
@@ -38,10 +39,10 @@ const inventoryData = [
 ];
 
 const INITIAL_PROJECTS = [
-  { id: 1, name: 'Skyline Towers (Phase 1)', progress: 65, manager: 'Alex Rivera', status: 'On Track', budget: 2500000, spent: 1625000 },
-  { id: 2, name: 'Horizon Heights', progress: 42, manager: 'Sarah Chen', status: 'Delayed', budget: 1800000, spent: 850000 },
-  { id: 3, name: 'Coastal Bridge', progress: 88, manager: 'Marcus Thorne', status: 'On Track', budget: 4200000, spent: 3600000 },
-  { id: 4, name: 'Urban Plaza', progress: 15, manager: 'Elena Vance', status: 'On Track', budget: 1200000, spent: 180000 },
+  { id: 1, name: 'Skyline Towers (Phase 1)', progress: 65, manager: 'Alex Rivera', status: 'On Track', budget: 25000000, spent: 16250000 },
+  { id: 2, name: 'Horizon Heights', progress: 42, manager: 'Sarah Chen', status: 'Delayed', budget: 18000000, spent: 8500000 },
+  { id: 3, name: 'Coastal Bridge', progress: 88, manager: 'Marcus Thorne', status: 'On Track', budget: 42000000, spent: 36000000 },
+  { id: 4, name: 'Urban Plaza', progress: 15, manager: 'Elena Vance', status: 'On Track', budget: 12000000, spent: 1800000 },
 ];
 
 export function Dashboard() {
@@ -197,7 +198,7 @@ export function Dashboard() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Budget ($)</label>
+                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Budget (₹)</label>
                     <input 
                       required
                       type="number" 
@@ -208,7 +209,7 @@ export function Dashboard() {
                     />
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Current Spent ($)</label>
+                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Current Spent (₹)</label>
                     <input 
                       required
                       type="number" 
@@ -238,14 +239,14 @@ export function Dashboard() {
       <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
         <StatCard 
           title="Total Budget" 
-          value={formatCurrency(5000000)} 
-          icon={Wallet} 
+          value={formatCurrency(50000000)} 
+          icon={IndianRupee} 
           color="blue"
           trend={{ value: 12, isPositive: true }}
         />
         <StatCard 
           title="Current Spending" 
-          value={formatCurrency(3200000)} 
+          value={formatCurrency(32000000)} 
           icon={TrendingUp} 
           color="purple"
           trend={{ value: 8, isPositive: false }}
@@ -258,7 +259,7 @@ export function Dashboard() {
         />
         <StatCard 
           title="Pending Payments" 
-          value={formatCurrency(45000)} 
+          value={formatCurrency(450000)} 
           icon={Clock} 
           color="green"
         />
@@ -465,10 +466,10 @@ export function Dashboard() {
               </thead>
               <tbody className="divide-y divide-slate-100 dark:divide-slate-800">
                 {[
-                  { name: 'Apex Steel Ltd', cat: 'Materials', date: 'Mar 20, 2024', amount: '$15,000', status: 'Paid', icon: ArrowUpRight, color: 'emerald' },
-                  { name: 'City Labor Union', cat: 'Labor', date: 'Mar 19, 2024', amount: '$8,000', status: 'Pending', icon: Clock, color: 'orange' },
-                  { name: 'Swift Logistics', cat: 'Transport', date: 'Mar 18, 2024', amount: '$4,500', status: 'Paid', icon: ArrowUpRight, color: 'emerald' },
-                  { name: 'Heavy Lift Rentals', cat: 'Equipment', date: 'Mar 17, 2024', amount: '$12,000', status: 'Paid', icon: ArrowUpRight, color: 'emerald' },
+                  { name: 'Apex Steel Ltd', cat: 'Materials', date: 'Mar 20, 2024', amount: '₹1,50,000', status: 'Paid', icon: ArrowUpRight, color: 'emerald' },
+                  { name: 'City Labor Union', cat: 'Labor', date: 'Mar 19, 2024', amount: '₹80,000', status: 'Pending', icon: Clock, color: 'orange' },
+                  { name: 'Swift Logistics', cat: 'Transport', date: 'Mar 18, 2024', amount: '₹45,000', status: 'Paid', icon: ArrowUpRight, color: 'emerald' },
+                  { name: 'Heavy Lift Rentals', cat: 'Equipment', date: 'Mar 17, 2024', amount: '₹1,20,000', status: 'Paid', icon: ArrowUpRight, color: 'emerald' },
                 ].map((tx, i) => (
                   <tr key={i} className="group hover:bg-slate-50 dark:hover:bg-slate-800/50 transition-colors">
                     <td className="py-4 font-bold text-slate-700 dark:text-slate-200">{tx.name}</td>

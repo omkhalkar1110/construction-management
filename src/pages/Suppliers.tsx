@@ -143,13 +143,13 @@ export function Suppliers() {
                     </select>
                   </div>
                   <div>
-                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Daily Wage ($)</label>
+                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Daily Wage (₹)</label>
                     <input 
                       required
                       type="number" 
                       value={newWorker.dailyWage}
                       onChange={(e) => setNewWorker(prev => ({ ...prev, dailyWage: e.target.value }))}
-                      placeholder="0.00"
+                      placeholder="0"
                       className="w-full px-4 py-3 bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 rounded-xl text-slate-700 dark:text-slate-200 focus:ring-2 focus:ring-blue-500/20 outline-none transition-all"
                     />
                   </div>

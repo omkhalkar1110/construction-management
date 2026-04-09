@@ -2,7 +2,7 @@ import React from 'react';
 import { 
   TrendingUp, 
   TrendingDown, 
-  DollarSign, 
+  IndianRupee, 
   PieChart as PieChartIcon,
   ArrowUpRight,
   ArrowDownRight,
@@ -139,7 +139,7 @@ export function Finance() {
 
                 <div className="grid grid-cols-2 gap-4">
                   <div>
-                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Amount ($)</label>
+                    <label className="block text-xs font-bold text-slate-500 dark:text-slate-400 uppercase tracking-wider mb-2">Amount (₹)</label>
                     <input 
                       required
                       type="number" 
@@ -204,7 +204,7 @@ export function Finance() {
         <StatCard 
           title="Total Revenue" 
           value={formatCurrency(1250000)} 
-          icon={DollarSign} 
+          icon={IndianRupee} 
           color="blue"
           trend={{ value: 15, isPositive: true }}
         />

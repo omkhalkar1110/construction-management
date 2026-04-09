@@ -3,7 +3,7 @@ import { Package, Plus, Search, Filter, AlertCircle, QrCode, MoreVertical, Downl
 import { ResponsiveContainer, AreaChart, Area, XAxis, YAxis, CartesianGrid, Tooltip } from 'recharts';
 import { Card } from '../components/UI';
 import { MOCK_MATERIALS } from '../data/mockData';
-import { cn } from '../lib/utils';
+import { cn, formatCurrency } from '../lib/utils';
 import { motion, AnimatePresence } from 'motion/react';
 import { useApp } from '../context/AppContext';
 import { VoiceInput } from '../components/VoiceInput';
@@ -279,9 +279,9 @@ export function Inventory() {
           <p className="text-xs text-slate-400 mt-2 font-medium">Critical status</p>
         </Card>
         <Card className="flex flex-col justify-between border-l-4 border-l-emerald-500">
-          <p className="text-sm text-slate-500 dark:text-slate-400">Total Value</p>
-          <h3 className="text-2xl font-bold mt-2">$245,000</h3>
-          <p className="text-xs text-slate-400 mt-2 font-medium">Estimated inventory value</p>
+          <p className="text-sm text-slate-500 dark:text-slate-400">Total Inventory Value</p>
+          <h3 className="text-2xl font-bold mt-2">{formatCurrency(2450000)}</h3>
+          <p className="text-xs text-slate-400 mt-2 font-medium">Estimated stock value</p>
         </Card>
       </div>
 
