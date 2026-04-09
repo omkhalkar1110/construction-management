@@ -1,11 +1,42 @@
-<div align="center">
+# BuildWise - Construction Management System
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+A polished, responsive construction management application with real-time inventory tracking, financial analytics, and voice-activated commands.
 
-  <h1>Built with AI Studio</h2>
+## Features
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+- **Dashboard**: Real-time project health and key metrics.
+- **Inventory**: QR-ready material tracking with low-stock alerts.
+- **Finance**: Cash flow analytics and transaction history.
+- **Invoices**: Automated invoice generation and tracking.
+- **Suppliers**: Comprehensive supplier and labor management.
+- **Voice Commands**: System-wide voice control powered by Gemini AI.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Deployment on Vercel
 
-</div>
+This application is ready for one-click deployment on Vercel.
+
+### Prerequisites
+
+- A Vercel account.
+- A Gemini API Key from [Google AI Studio](https://aistudio.google.com/app/apikey).
+
+### Steps
+
+1. **Push to GitHub**: Push this repository to your GitHub account.
+2. **Import to Vercel**: Create a new project in Vercel and import your repository.
+3. **Configure Environment Variables**:
+   - Add `GEMINI_API_KEY`: Your Gemini API key.
+4. **Deploy**: Vercel will automatically detect the Vite configuration and deploy the app.
+
+### SPA Routing
+
+A `vercel.json` file is included to handle Single Page Application (SPA) routing, ensuring that page refreshes work correctly.
+
+## Tech Stack
+
+- **Framework**: React 19 + Vite
+- **Styling**: Tailwind CSS 4
+- **Animations**: Motion (formerly Framer Motion)
+- **Icons**: Lucide React
+- **Charts**: Recharts
+- **AI**: Google Gemini API (@google/genai)

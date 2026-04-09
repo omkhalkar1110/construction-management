@@ -1,0 +1,5 @@
+{
+  "name": "BuildFlow - Real-Time Construction Management",
+  "description": "A futuristic, real-time construction management platform for tracking inventory, finances, and multi-site projects with smart alerts and invoice generation.",
+  "requestFramePermissions": ["microphone"]
+}
